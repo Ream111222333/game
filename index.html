@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Highway Race Pro – Multi-Lane Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <!-- Game Canvas -->
+        <canvas id="game-canvas"></canvas>
+
+        <!-- HUD Overlay -->
+        <div id="ui-hud">
+            <div class="hud-left">
+                <div class="stat">
+                    <span class="label">DISTANCE</span>
+                    <span id="distance" class="value">0</span> km
+                </div>
+                <div class="stat">
+                    <span class="label">SCORE</span>
+                    <span id="score" class="value">0</span>
+                </div>
+            </div>
+            <div class="hud-center">
+                <div class="stat speed-stat">
+                    <span class="label">SPEED</span>
+                    <span id="speed" class="value">120</span>
+                </div>
+            </div>
+            <div class="hud-right">
+                <div class="stat">
+                    <span class="label">BEST</span>
+                    <span id="highscore" class="value">0</span> km
+                </div>
+                <div class="stat">
+                    <span class="label">LEVEL</span>
+                    <span id="level">1</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="overlay active">
+            <div class="overlay-content">
+                <div class="game-title">
+                    <h1>HIGHWAY RACE PRO</h1>
+                    <p class="subtitle">4-LANE ENDLESS CHALLENGE</p>
+                </div>
+                <div class="start-info">
+                    <h2>Race the Traffic</h2>
+                    <p>Navigate through multiple lanes at extreme speeds</p>
+                    <ul class="features">
+                        <li>⚡ 4 Dynamic Lanes</li>
+                        <li>🚀 Progressive Speed Boost</li>
+                        <li>💥 Intense Gameplay</li>
+                        <li>📱 Mobile Optimized</li>
+                    </ul>
+                </div>
+                <div class="controls-info">
+                    <p class="controls-title">CONTROLS</p>
+                    <p class="controls-text">← → ARROW KEYS / A D / SWIPE</p>
+                </div>
+                <button id="start-button" class="btn-primary">START RACE</button>
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="overlay">
+            <div class="overlay-content">
+                <div class="game-over-title">
+                    <h2>RACE ENDED</h2>
+                </div>
+                <div class="result-stats">
+                    <div class="stat-block">
+                        <span class="stat-label">Distance</span>
+                        <span class="stat-value" id="final-distance">0</span> km
+                    </div>
+                    <div class="stat-block">
+                        <span class="stat-label">Score</span>
+                        <span class="stat-value" id="final-score">0</span>
+                    </div>
+                    <div class="stat-block">
+                        <span class="stat-label">Max Speed</span>
+                        <span class="stat-value" id="final-speed">120</span> km/h
+                    </div>
+                </div>
+                <button id="restart-button" class="btn-primary">PLAY AGAIN</button>
+                <p class="motivation">🏁 Push your limits — beat your record!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
